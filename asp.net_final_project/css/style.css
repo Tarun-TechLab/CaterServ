@@ -239,29 +239,6 @@ h4, h5, h6, .h4, .h5, .h6 {
 .menu .menu-item .border-bottom {
     border-bottom-style: dashed !important;
 }
-.dish-photo {
-    width: 100px;
-    height: 100px;
-    object-fit: cover;
-}
-
-.dish-thumb {
-    width: 45px;
-    height: 45px;
-    object-fit: cover;
-    flex-shrink: 0;
-}
-
-.booking-dish-qty {
-    width: 75px;
-    flex-shrink: 0;
-    text-align: center;
-}
-
-.dish-photo-wide {
-    height: 220px;
-    object-fit: cover;
-}
 /*** Menu End ***/
 
 
