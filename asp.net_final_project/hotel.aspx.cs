@@ -97,7 +97,7 @@ namespace asp.net_final_project
 
             cmd.ExecuteNonQuery();
 
-           
+            con.Close();
 
 
             clear();

@@ -22,13 +22,13 @@
 
                         <div class="text-center">
 
-                            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">menu
+                            <small class="d-inline-block fw-bold text-dark text-uppercase bg-light border border-primary rounded-pill px-4 py-1 mb-3">Hotel
                             </small>
 
-                            <h1 class="display-5 mb-5">Add menu</h1>
+                            <h1 class="display-5 mb-5">Add Menu</h1>
 
                         </div>
-                        <a href="showhotel.aspx">Show Manu</a>
+                        <a href="showhotel.aspx">Show menu</a>
                         <div class="row g-4 form">
 
                             <!-- Hotel Name -->
@@ -37,7 +37,7 @@
                                 <asp:TextBox ID="txtHotelName"
                                     runat="server"
                                     CssClass="form-control border-primary p-2"
-                                    placeholder="disess">
+                                    placeholder="Menu Name">
                                 </asp:TextBox>
 
                             </div>
@@ -48,7 +48,7 @@
                                 <asp:TextBox ID="txtOwnerName"
                                     runat="server"
                                     CssClass="form-control border-primary p-2"
-                                    placeholder="dis Name">
+                                    placeholder="Owner Name">
                                 </asp:TextBox>
 
                             </div>
@@ -107,9 +107,9 @@
                                     runat="server"
                                     CssClass="form-select border-primary p-2">
 
-                                    <asp:ListItem Text="Select menu Type" Value=""></asp:ListItem>
-                                    <asp:ListItem Text="panjabi" Value="panjabi"></asp:ListItem>
-                                    <asp:ListItem Text="gujarati" Value="gujarati"></asp:ListItem>
+                                    <asp:ListItem Text="Select Hotel Type" Value=""></asp:ListItem>
+                                    <asp:ListItem Text="Panjabi" Value="Panjabi"></asp:ListItem>
+                                    <asp:ListItem Text="Gujarati" Value="Gujarati"></asp:ListItem>
 
                                 </asp:DropDownList>
 

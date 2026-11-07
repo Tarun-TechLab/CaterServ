@@ -67,7 +67,6 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include=".gitignore" />
     <Content Include="404.html" />
     <Content Include="about.html" />
     <Content Include="App_Data\Database1.mdf" />
@@ -95,32 +94,7 @@
     <Content Include="img\event-6.jpg" />
     <Content Include="img\event-7.jpg" />
     <Content Include="img\event-8.jpg" />
-    <Content Include="img\events\Casual-01.jpg" />
-    <Content Include="img\events\Casual-02.jpg" />
-    <Content Include="img\events\Casual-03.jpg" />
-    <Content Include="img\events\Casual-04.jpg" />
-    <Content Include="img\events\Casual-05.jpg" />
-    <Content Include="img\events\Casual-06.jpg" />
-    <Content Include="img\events\Casual-07.jpg" />
-    <Content Include="img\events\Casual-08.jpg" />
-    <Content Include="img\events\Corporate-01.jpg" />
-    <Content Include="img\events\Corporate-02.jpg" />
-    <Content Include="img\events\Corporate-03.jpg" />
-    <Content Include="img\events\Corporate-04.jpg" />
-    <Content Include="img\events\Corporate-05.jpg" />
-    <Content Include="img\events\Wedding-01.jpg" />
-    <Content Include="img\events\Wedding-02.jpg" />
-    <Content Include="img\events\Wedding-03.jpg" />
-    <Content Include="img\events\Wedding-04.jpg" />
     <Content Include="img\fact.jpg" />
-    <Content Include="img\gujarati\Bajri_Na_Vada.jpg" />
-    <Content Include="img\gujarati\Chilli_Cheese_Toast.jpg" />
-    <Content Include="img\gujarati\Chorafali.jpg" />
-    <Content Include="img\gujarati\Dabeli.jpg" />
-    <Content Include="img\gujarati\Dudhi_Thepla.jpg" />
-    <Content Include="img\gujarati\Instant_Oats_Rava_Dhokla.jpg" />
-    <Content Include="img\gujarati\Phulka_Roti.jpg" />
-    <Content Include="img\gujarati\Sandwich_Dhokla.jpg" />
     <Content Include="img\hero.png" />
     <Content Include="img\menu-01.jpg" />
     <Content Include="img\menu-02.jpg" />
@@ -132,14 +106,6 @@
     <Content Include="img\menu-08.jpg" />
     <Content Include="img\menu-09.jpg" />
     <Content Include="img\menu-10.jpg" />
-    <Content Include="img\punjabi\Chole_Bhature.jpg" />
-    <Content Include="img\punjabi\Dal_makhani.jpg" />
-    <Content Include="img\punjabi\Garlic_Naan.jpg" />
-    <Content Include="img\punjabi\Kulcha.jpg" />
-    <Content Include="img\punjabi\Malai_Lassi.jpg" />
-    <Content Include="img\punjabi\Missi_Roti.jpg" />
-    <Content Include="img\punjabi\Paneer_Butter_Masala.jpg" />
-    <Content Include="img\punjabi\Paneer_Tikka.jpg" />
     <Content Include="img\team-1.jpg" />
     <Content Include="img\team-2.jpg" />
     <Content Include="img\team-3.jpg" />
