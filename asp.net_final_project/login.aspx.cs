@@ -44,33 +44,31 @@ namespace asp.net_final_project
         {
             getcon();
 
-
-            da = new SqlDataAdapter(
-                "SELECT * FROM Register_tbl WHERE Email='" +
-                txtEmail.Text +
-                "' AND Password='" +
-                txtPassword.Text +
-                "'",
-                con
-            );
-
-
+            da = new SqlDataAdapter("SELECT * FROM Admin_tbl WHERE Email='" + txtEmail.Text + "' AND Password='" + txtPassword.Text + "'", con);
             ds = new DataSet();
-
             da.Fill(ds);
-
 
             if (ds.Tables[0].Rows.Count > 0)
             {
-                Session["Email"] = txtEmail.Text;
-
-                Response.Redirect("hotel.aspx");
+                Session["admin"] = txtEmail.Text;
+                Response.Redirect("admin.aspx");
             }
             else
             {
-                Label1.Text = "Invalid Email or Password";
-            }
+                da = new SqlDataAdapter("SELECT * FROM Register_tbl WHERE Email='" + txtEmail.Text + "' AND Password='" + txtPassword.Text + "'", con);
+                ds = new DataSet();
+                da.Fill(ds);
 
+                if (ds.Tables[0].Rows.Count > 0)
+                {
+                    Session["Email"] = txtEmail.Text;
+                    Response.Redirect("index.aspx");
+                }
+                else
+                {
+                    Label1.Text = "Invalid Email or Password";
+                }
+            }
 
             con.Close();
         }

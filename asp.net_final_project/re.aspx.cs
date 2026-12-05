@@ -1,280 +1,4 @@
-﻿//using System;
-//using System.Collections.Generic;
-//using System.Configuration;
-//using System.Data;
-//using System.Data.SqlClient;
-//using System.Linq;
-//using System.Web;
-//using System.Web.UI;
-//using System.Web.UI.WebControls;
-
-//namespace asp.net_final_project
-//{
-//    public partial class re : System.Web.UI.Page
-//    {
-
-//        SqlConnection con;
-//        SqlDataAdapter da;
-//        DataSet ds;
-//        SqlCommand cmd;
-
-
-//        string s = ConfigurationManager.ConnectionStrings["y"].ConnectionString;
-
-
-//        protected void Page_Load(object sender, EventArgs e)
-//        {
-//            fillgrid();
-
-//        }
-//        // DATABASE CONNECTION
-//        void getcon()
-//        {
-//            con = new SqlConnection(s);
-
-//            if (con.State == ConnectionState.Closed)
-//            {
-//                con.Open();
-//            }
-//        }
-
-
-//        // CLEAR FORM
-//        void clear()
-//        {
-//            ddlCountry.SelectedIndex = 0;
-
-//            ddlCity.Items.Clear();
-
-//            ddlCity.Items.Add(
-//                new ListItem("Select City", "")
-//            );
-
-//            ddlPalace.SelectedIndex = 0;
-
-//            ddlEventType.SelectedIndex = 0;
-
-//            ddlNoOfPalace.SelectedIndex = 0;
-
-//            ddlFoodType.SelectedIndex = 0;
-
-//            txtContact.Text = "";
-
-//            txtDate.Text = "";
-
-//            txtEmail.Text = "";
-//        }
-
-
-//        // DISPLAY DATA IN GRIDVIEW
-//        void fillgrid()
-//        {
-//            getcon();
-
-//            da = new SqlDataAdapter(
-//                "SELECT * FROM emp",
-//                con
-//            );
-
-//            ds = new DataSet();
-
-//            da.Fill(ds);
-
-//            GridView1.DataSource = ds;
-
-//            GridView1.DataBind();
-
-//            con.Close();
-//        }
-
-
-//        // LOAD DATA FOR EDIT
-//        void filldata()
-//        {
-//            getcon();
-
-//            da = new SqlDataAdapter(
-//                "SELECT * FROM emp WHERE Id=" +
-//                ViewState["Id"],
-//                con
-//            );
-
-//            ds = new DataSet();
-
-//            da.Fill(ds);
-
-
-//            if (ds.Tables[0].Rows.Count > 0)
-//            {
-//                // COUNTRY
-//                ddlCountry.SelectedValue =
-//                    ds.Tables[0].Rows[0]["Country"].ToString();
-
-
-//                // LOAD CITY ACCORDING TO COUNTRY
-//                ddlCountry_SelectedIndexChanged(
-//                    null,
-//                    null
-//                );
-
-
-//                // CITY
-//                ddlCity.SelectedValue =
-//                    ds.Tables[0].Rows[0]["City"].ToString();
-
-
-//                // PALACE
-//                ddlPalace.SelectedValue =
-//                    ds.Tables[0].Rows[0]["Palace"].ToString();
-
-
-//                // EVENT TYPE
-//                ddlEventType.SelectedValue =
-//                    ds.Tables[0].Rows[0]["EventType"].ToString();
-
-
-//                // NUMBER OF PALACE
-//                ddlNoOfPalace.SelectedValue =
-//                    ds.Tables[0].Rows[0]["NoOfPlace"].ToString();
-
-
-//                // FOOD TYPE
-//                ddlFoodType.SelectedValue =
-//                    ds.Tables[0].Rows[0]["FoodType"].ToString();
-//            }
-
-//            con.Close();
-//        }
-
-
-
-
-//        protected void Button1_Click(object sender, EventArgs e)
-//        {
-//            // =========================
-//            // INSERT
-//            // =========================
-//            if (Button1.Text == "Save")
-//            {
-//                getcon();
-
-
-//                cmd = new SqlCommand(
-//                    "INSERT INTO emp " +
-//                    "(Country, City, Palace, EventType, NoOfPlace, FoodType, Mobile, Date, Email) " +
-//                    "VALUES ('" +
-//                    ddlCountry.SelectedValue + "','" +
-//                    ddlCity.SelectedValue + "','" +
-//                    ddlPalace.SelectedValue + "','" +
-//                    ddlEventType.SelectedValue + "','" +
-//                    ddlNoOfPalace.SelectedValue + "','" +
-//                    ddlFoodType.SelectedValue + "','" +
-//                    txtContact.Text + "','" +
-//                    txtDate.Text + "','" +
-//                    txtEmail.Text + "')",
-//                    con
-//                );
-
-
-//                cmd.ExecuteNonQuery();
-
-//                con.Close();
-
-
-//                fillgrid();
-
-//                clear();
-//            }
-
-
-//            // =========================
-//            // UPDATE
-//            // =========================
-//            else
-//            {
-//                getcon();
-
-
-//                cmd = new SqlCommand(
-//                    "UPDATE emp SET " +
-//                    "Country='" + ddlCountry.SelectedValue + "', " +
-//                    "City='" + ddlCity.SelectedValue + "', " +
-//                    "Palace='" + ddlPalace.SelectedValue + "', " +
-//                    "EventType='" + ddlEventType.SelectedValue + "', " +
-//                    "NoOfPlace='" + ddlNoOfPalace.SelectedValue + "', " +
-//                    "FoodType='" + ddlFoodType.SelectedValue + "' " +
-//                    "WHERE Id=" + ViewState["Id"],
-//                    con
-//                );
-
-
-//                cmd.ExecuteNonQuery();
-
-//                con.Close();
-
-
-//                fillgrid();
-
-//                clear();
-//                Button1.Text = "Save";
-
-//            }
-//        }
-
-//        protected void ddlCountry_SelectedIndexChanged(object sender, EventArgs e)
-//        {
-
-//        }
-
-//        protected void GridView1_RowCommand(object sender, GridViewCommandEventArgs e)
-//        {
-//            // =========================
-//            // EDIT
-//            // =========================
-//            if (e.CommandName == "cmd_edt")
-//            {
-//                int id =
-//                    Convert.ToInt32(e.CommandArgument);
-
-
-//                ViewState["Id"] = id;
-
-
-//                Button1.Text = "Update";
-
-
-//                filldata();
-//            }
-
-
-//            // =========================
-//            // DELETE
-//            // =========================
-//            else if (e.CommandName == "cmd_del")
-//            {
-//                getcon();
-
-
-//                cmd = new SqlCommand(
-//                    "DELETE FROM emp WHERE Id=" +
-//                    e.CommandArgument,
-//                    con
-//                );
-
-
-//                cmd.ExecuteNonQuery();
-
-//                con.Close();
-
-
-//                fillgrid();
-
-//            }
-//        }
-//    }
-//}
-
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Configuration;
 using System.Data;
@@ -288,24 +12,28 @@ namespace asp.net_final_project
 {
     public partial class re : System.Web.UI.Page
     {
-
         SqlConnection con;
         SqlDataAdapter da;
         DataSet ds;
         SqlCommand cmd;
 
-
         string s = ConfigurationManager.ConnectionStrings["y"].ConnectionString;
-
 
         protected void Page_Load(object sender, EventArgs e)
         {
-            fillgrid();
-
+            if (Session["Email"] != null)
+            {
+                if (!IsPostBack)
+                {
+                    txtEmail.Text = Session["Email"].ToString();
+                }
+            }
+            else
+            {
+                Response.Redirect("login.aspx");
+            }
         }
 
-
-        // DATABASE CONNECTION
         void getcon()
         {
             con = new SqlConnection(s);
@@ -316,221 +44,163 @@ namespace asp.net_final_project
             }
         }
 
-
-        // CLEAR FORM
         void clear()
         {
-            ddlCountry.SelectedIndex = 0;
+            ddlState.SelectedIndex = 0;
 
             ddlCity.Items.Clear();
-
-            ddlCity.Items.Add(
-                new ListItem("Select City", "")
-            );
-
-            ddlPalace.SelectedIndex = 0;
+            ddlCity.Items.Add(new ListItem("Select City", ""));
 
             ddlEventType.SelectedIndex = 0;
-
-            ddlNoOfPalace.SelectedIndex = 0;
-
             ddlFoodType.SelectedIndex = 0;
 
+            txtTables.Text = "";
             txtContact.Text = "";
-
             txtDate.Text = "";
+            txtEmail.Text = Session["Email"].ToString();
 
-            txtEmail.Text = "";
+            filldishes();
         }
 
-
-        // DISPLAY DATA IN GRIDVIEW
-        void fillgrid()
+        void filldishes()
         {
             getcon();
-
-            da = new SqlDataAdapter(
-                "SELECT * FROM emp",
-                con
-            );
-
+            da = new SqlDataAdapter("SELECT * FROM Menu_tbl WHERE FoodType='" + ddlFoodType.SelectedValue + "'", con);
             ds = new DataSet();
-
             da.Fill(ds);
-
             GridView1.DataSource = ds;
-
             GridView1.DataBind();
-
             con.Close();
         }
 
-
-        // LOAD DATA FOR EDIT
-        void filldata()
+        protected void ddlState_SelectedIndexChanged(object sender, EventArgs e)
         {
-            getcon();
+            ddlCity.Items.Clear();
+            ddlCity.Items.Add(new ListItem("Select City", ""));
 
-            da = new SqlDataAdapter(
-                "SELECT * FROM emp WHERE Id=" +
-                ViewState["Id"],
-                con
-            );
-
-            ds = new DataSet();
-
-            da.Fill(ds);
-
-
-            if (ds.Tables[0].Rows.Count > 0)
+            if (ddlState.SelectedValue == "Gujarat")
             {
-                ddlCountry.SelectedValue =
-                    ds.Tables[0].Rows[0]["Country"].ToString();
-
-
-                ddlCountry_SelectedIndexChanged(
-                    null,
-                    null
-                );
-
-
-                ddlCity.SelectedValue =
-                    ds.Tables[0].Rows[0]["City"].ToString();
-
-
-                ddlPalace.SelectedValue =
-                    ds.Tables[0].Rows[0]["Palace"].ToString();
-
-
-                ddlEventType.SelectedValue =
-                    ds.Tables[0].Rows[0]["EventType"].ToString();
-
-
-                ddlNoOfPalace.SelectedValue =
-                    ds.Tables[0].Rows[0]["NoOfPlace"].ToString();
-
-
-                ddlFoodType.SelectedValue =
-                    ds.Tables[0].Rows[0]["FoodType"].ToString();
+                ddlCity.Items.Add("Ahmedabad");
+                ddlCity.Items.Add("Surat");
+                ddlCity.Items.Add("Vadodara");
+                ddlCity.Items.Add("Rajkot");
+                ddlCity.Items.Add("Bhavnagar");
             }
-
-            con.Close();
+            else if (ddlState.SelectedValue == "Punjab")
+            {
+                ddlCity.Items.Add("Amritsar");
+                ddlCity.Items.Add("Ludhiana");
+                ddlCity.Items.Add("Jalandhar");
+                ddlCity.Items.Add("Patiala");
+                ddlCity.Items.Add("Bathinda");
+            }
+            else if (ddlState.SelectedValue == "Maharashtra")
+            {
+                ddlCity.Items.Add("Mumbai");
+                ddlCity.Items.Add("Pune");
+                ddlCity.Items.Add("Nagpur");
+                ddlCity.Items.Add("Nashik");
+                ddlCity.Items.Add("Aurangabad");
+            }
+            else if (ddlState.SelectedValue == "Rajasthan")
+            {
+                ddlCity.Items.Add("Jaipur");
+                ddlCity.Items.Add("Udaipur");
+                ddlCity.Items.Add("Jodhpur");
+                ddlCity.Items.Add("Kota");
+                ddlCity.Items.Add("Ajmer");
+            }
+            else if (ddlState.SelectedValue == "Delhi")
+            {
+                ddlCity.Items.Add("New Delhi");
+                ddlCity.Items.Add("Dwarka");
+                ddlCity.Items.Add("Rohini");
+                ddlCity.Items.Add("Saket");
+                ddlCity.Items.Add("Karol Bagh");
+            }
+            else if (ddlState.SelectedValue == "Karnataka")
+            {
+                ddlCity.Items.Add("Bengaluru");
+                ddlCity.Items.Add("Mysuru");
+                ddlCity.Items.Add("Mangaluru");
+                ddlCity.Items.Add("Hubballi");
+                ddlCity.Items.Add("Belagavi");
+            }
+            else if (ddlState.SelectedValue == "Uttar Pradesh")
+            {
+                ddlCity.Items.Add("Lucknow");
+                ddlCity.Items.Add("Kanpur");
+                ddlCity.Items.Add("Agra");
+                ddlCity.Items.Add("Varanasi");
+                ddlCity.Items.Add("Noida");
+            }
+            else if (ddlState.SelectedValue == "West Bengal")
+            {
+                ddlCity.Items.Add("Kolkata");
+                ddlCity.Items.Add("Howrah");
+                ddlCity.Items.Add("Durgapur");
+                ddlCity.Items.Add("Siliguri");
+                ddlCity.Items.Add("Asansol");
+            }
         }
 
+        protected void ddlFoodType_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            filldishes();
+        }
 
         protected void Button1_Click(object sender, EventArgs e)
         {
-            // INSERT
-            if (Button1.Text == "Save")
+            if (ddlState.SelectedValue == "" || ddlCity.SelectedValue == "" || ddlEventType.SelectedValue == "" || ddlFoodType.SelectedValue == "" || txtTables.Text == "" || txtContact.Text == "" || txtDate.Text == "" || txtEmail.Text == "")
             {
-                getcon();
-
-
-                cmd = new SqlCommand(
-                    "INSERT INTO emp " +
-                    "(Country, City, Palace, EventType, NoOfPlace, FoodType, Mobile, Date, Email) " +
-                    "VALUES ('" +
-                    ddlCountry.SelectedValue + "','" +
-                    ddlCity.SelectedValue + "','" +
-                    ddlPalace.SelectedValue + "','" +
-                    ddlEventType.SelectedValue + "','" +
-                    ddlNoOfPalace.SelectedValue + "','" +
-                    ddlFoodType.SelectedValue + "','" +
-                    txtContact.Text + "','" +
-                    txtDate.Text + "','" +
-                    txtEmail.Text + "')",
-                    con
-                );
-
-
-                cmd.ExecuteNonQuery();
-
-                con.Close();
-
-
-                fillgrid();
-
-                clear();
+                Label1.Text = "Please fill all the details.";
             }
-
-
-            // UPDATE
             else
             {
+                int total = 0;
+                List<string> dishes = new List<string>();
+
+                foreach (GridViewRow row in GridView1.Rows)
+                {
+                    DropDownList ddlqty = (DropDownList)row.FindControl("DropDownList1");
+                    int qty = int.Parse(ddlqty.SelectedValue);
+
+                    if (qty > 0)
+                    {
+                        Label lblName = (Label)row.FindControl("lblName");
+                        Label lblPrice = (Label)row.FindControl("lblPrice");
+
+                        dishes.Add(lblName.Text + " x " + qty);
+                        total += Convert.ToInt32(lblPrice.Text) * qty;
+                    }
+                }
+
+                string dishlist = string.Join(", ", dishes);
+
                 getcon();
-
-
                 cmd = new SqlCommand(
-                    "UPDATE emp SET " +
-                    "Country='" + ddlCountry.SelectedValue + "', " +
-                    "City='" + ddlCity.SelectedValue + "', " +
-                    "Palace='" + ddlPalace.SelectedValue + "', " +
-                    "EventType='" + ddlEventType.SelectedValue + "', " +
-                    "NoOfPlace='" + ddlNoOfPalace.SelectedValue + "', " +
-                    "FoodType='" + ddlFoodType.SelectedValue + "' " +
-                    "WHERE Id=" + ViewState["Id"],
+                    "INSERT INTO Booking_tbl " +
+                    "(UserEmail, StateName, City, EventType, FoodType, NoOfTables, Mobile, EventDate, Email, Dishes, Total, Status, EstTime, Note, BookDate) " +
+                    "VALUES ('" +
+                    Session["Email"] + "','" +
+                    ddlState.SelectedValue + "','" +
+                    ddlCity.SelectedValue + "','" +
+                    ddlEventType.SelectedValue + "','" +
+                    ddlFoodType.SelectedValue + "','" +
+                    txtTables.Text + "','" +
+                    txtContact.Text + "','" +
+                    txtDate.Text + "','" +
+                    txtEmail.Text + "','" +
+                    dishlist + "','" +
+                    total + "','Pending','','','" +
+                    DateTime.Now.ToString("dd-MM-yyyy") + "')",
                     con
                 );
-
-
                 cmd.ExecuteNonQuery();
-
                 con.Close();
-
-
-                fillgrid();
 
                 clear();
-
-                Button1.Text = "Save";
-            }
-        }
-
-
-        protected void ddlCountry_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
-        }
-
-
-        protected void GridView1_RowCommand(object sender, GridViewCommandEventArgs e)
-        {
-            // EDIT
-            if (e.CommandName == "cmd_edt")
-            {
-                int id =
-                    Convert.ToInt32(e.CommandArgument);
-
-
-                ViewState["Id"] = id;
-
-
-                Button1.Text = "Update";
-
-
-                filldata();
-            }
-
-
-            // DELETE
-            else if (e.CommandName == "cmd_del")
-            {
-                getcon();
-
-
-                cmd = new SqlCommand(
-                    "DELETE FROM emp WHERE Id=" +
-                    e.CommandArgument,
-                    con
-                );
-
-
-                cmd.ExecuteNonQuery();
-
-                con.Close();
-
-
-                fillgrid();
+                Label1.Text = "Your booking request is sent. Total: Rs. " + total + ". You can follow its status in My Profile.";
             }
         }
     }
