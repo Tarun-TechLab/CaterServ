@@ -67,20 +67,18 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="404.html" />
-    <Content Include="about.html" />
+    <Content Include="about.aspx" />
+    <Content Include="admin.aspx" />
+    <Content Include="adminmenu.aspx" />
     <Content Include="App_Data\Database1.mdf" />
     <Content Include="App_Data\Database1_log.ldf">
       <DependentUpon>Database1.mdf</DependentUpon>
     </Content>
-    <Content Include="blog.html" />
-    <Content Include="book.html" />
-    <Content Include="catering-services-website-template.jpg" />
-    <Content Include="contact.html" />
+    <Content Include="blog.aspx" />
+    <Content Include="contact.aspx" />
     <Content Include="css\bootstrap.min.css" />
     <Content Include="css\style.css" />
-    <Content Include="event.html" />
-    <Content Include="hotel.aspx" />
+    <Content Include="event.aspx" />
     <Content Include="img\about.jpg" />
     <Content Include="img\background-site.jpg" />
     <Content Include="img\blog-1.jpg" />
@@ -94,7 +92,32 @@
     <Content Include="img\event-6.jpg" />
     <Content Include="img\event-7.jpg" />
     <Content Include="img\event-8.jpg" />
+    <Content Include="img\events\Casual-01.jpg" />
+    <Content Include="img\events\Casual-02.jpg" />
+    <Content Include="img\events\Casual-03.jpg" />
+    <Content Include="img\events\Casual-04.jpg" />
+    <Content Include="img\events\Casual-05.jpg" />
+    <Content Include="img\events\Casual-06.jpg" />
+    <Content Include="img\events\Casual-07.jpg" />
+    <Content Include="img\events\Casual-08.jpg" />
+    <Content Include="img\events\Corporate-01.jpg" />
+    <Content Include="img\events\Corporate-02.jpg" />
+    <Content Include="img\events\Corporate-03.jpg" />
+    <Content Include="img\events\Corporate-04.jpg" />
+    <Content Include="img\events\Corporate-05.jpg" />
+    <Content Include="img\events\Wedding-01.jpg" />
+    <Content Include="img\events\Wedding-02.jpg" />
+    <Content Include="img\events\Wedding-03.jpg" />
+    <Content Include="img\events\Wedding-04.jpg" />
     <Content Include="img\fact.jpg" />
+    <Content Include="img\gujarati\Bajri_Na_Vada.jpg" />
+    <Content Include="img\gujarati\Chilli_Cheese_Toast.jpg" />
+    <Content Include="img\gujarati\Chorafali.jpg" />
+    <Content Include="img\gujarati\Dabeli.jpg" />
+    <Content Include="img\gujarati\Dudhi_Thepla.jpg" />
+    <Content Include="img\gujarati\Instant_Oats_Rava_Dhokla.jpg" />
+    <Content Include="img\gujarati\Phulka_Roti.jpg" />
+    <Content Include="img\gujarati\Sandwich_Dhokla.jpg" />
     <Content Include="img\hero.png" />
     <Content Include="img\menu-01.jpg" />
     <Content Include="img\menu-02.jpg" />
@@ -106,6 +129,14 @@
     <Content Include="img\menu-08.jpg" />
     <Content Include="img\menu-09.jpg" />
     <Content Include="img\menu-10.jpg" />
+    <Content Include="img\punjabi\Chole_Bhature.jpg" />
+    <Content Include="img\punjabi\Dal_makhani.jpg" />
+    <Content Include="img\punjabi\Garlic_Naan.jpg" />
+    <Content Include="img\punjabi\Kulcha.jpg" />
+    <Content Include="img\punjabi\Malai_Lassi.jpg" />
+    <Content Include="img\punjabi\Missi_Roti.jpg" />
+    <Content Include="img\punjabi\Paneer_Butter_Masala.jpg" />
+    <Content Include="img\punjabi\Paneer_Tikka.jpg" />
     <Content Include="img\team-1.jpg" />
     <Content Include="img\team-2.jpg" />
     <Content Include="img\team-3.jpg" />
@@ -114,7 +145,6 @@
     <Content Include="img\testimonial-2.jpg" />
     <Content Include="img\testimonial-3.jpg" />
     <Content Include="img\testimonial-4.jpg" />
-    <Content Include="index.html" />
     <Content Include="js\main.js" />
     <Content Include="lib\animate\animate.css" />
     <Content Include="lib\animate\animate.min.css" />
@@ -134,24 +164,74 @@
     <Content Include="lib\wow\wow.min.js" />
     <Content Include="LICENSE.txt" />
     <Content Include="login.aspx" />
-    <Content Include="menu.html" />
+    <Content Include="menu.aspx" />
+    <Content Include="MenuImages\Bajri_Na_Vada.jpg" />
+    <Content Include="MenuImages\Chilli_Cheese_Toast.jpg" />
+    <Content Include="MenuImages\Chorafali.jpg" />
+    <Content Include="MenuImages\Dabeli.jpg" />
+    <Content Include="MenuImages\Dudhi_Thepla.jpg" />
+    <Content Include="MenuImages\Instant_Oats_Rava_Dhokla.jpg" />
+    <Content Include="MenuImages\Phulka_Roti.jpg" />
+    <Content Include="MenuImages\Sandwich_Dhokla.jpg" />
+    <Content Include="MenuImages\Chole_Bhature.jpg" />
+    <Content Include="MenuImages\Dal_makhani.jpg" />
+    <Content Include="MenuImages\Garlic_Naan.jpg" />
+    <Content Include="MenuImages\Kulcha.jpg" />
+    <Content Include="MenuImages\Malai_Lassi.jpg" />
+    <Content Include="MenuImages\Missi_Roti.jpg" />
+    <Content Include="MenuImages\Paneer_Butter_Masala.jpg" />
+    <Content Include="MenuImages\Paneer_Tikka.jpg" />
+    <Content Include="profile.aspx" />
     <Content Include="re.aspx" />
-    <Content Include="READ-ME.txt" />
     <Content Include="register.aspx" />
-    <Content Include="service.html" />
-    <Content Include="showhotel.aspx" />
-    <Content Include="team.html" />
-    <Content Include="testimonial.html" />
+    <Content Include="service.aspx" />
+    <Content Include="team.aspx" />
+    <Content Include="testimonial.aspx" />
     <Content Include="Web.config" />
     <Content Include="index.aspx" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="hotel.aspx.cs">
-      <DependentUpon>hotel.aspx</DependentUpon>
+    <Compile Include="about.aspx.cs">
+      <DependentUpon>about.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="hotel.aspx.designer.cs">
-      <DependentUpon>hotel.aspx</DependentUpon>
+    <Compile Include="about.aspx.designer.cs">
+      <DependentUpon>about.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admin.aspx.cs">
+      <DependentUpon>admin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admin.aspx.designer.cs">
+      <DependentUpon>admin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="adminmenu.aspx.cs">
+      <DependentUpon>adminmenu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adminmenu.aspx.designer.cs">
+      <DependentUpon>adminmenu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="blog.aspx.cs">
+      <DependentUpon>blog.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="blog.aspx.designer.cs">
+      <DependentUpon>blog.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="contact.aspx.cs">
+      <DependentUpon>contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="contact.aspx.designer.cs">
+      <DependentUpon>contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="event.aspx.cs">
+      <DependentUpon>event.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="event.aspx.designer.cs">
+      <DependentUpon>event.aspx</DependentUpon>
     </Compile>
     <Compile Include="login.aspx.cs">
       <DependentUpon>login.aspx</DependentUpon>
@@ -159,6 +239,20 @@
     </Compile>
     <Compile Include="login.aspx.designer.cs">
       <DependentUpon>login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="menu.aspx.cs">
+      <DependentUpon>menu.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="menu.aspx.designer.cs">
+      <DependentUpon>menu.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="profile.aspx.cs">
+      <DependentUpon>profile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="profile.aspx.designer.cs">
+      <DependentUpon>profile.aspx</DependentUpon>
     </Compile>
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="re.aspx.cs">
@@ -175,12 +269,12 @@
     <Compile Include="register.aspx.designer.cs">
       <DependentUpon>register.aspx</DependentUpon>
     </Compile>
-    <Compile Include="showhotel.aspx.cs">
-      <DependentUpon>showhotel.aspx</DependentUpon>
+    <Compile Include="service.aspx.cs">
+      <DependentUpon>service.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="showhotel.aspx.designer.cs">
-      <DependentUpon>showhotel.aspx</DependentUpon>
+    <Compile Include="service.aspx.designer.cs">
+      <DependentUpon>service.aspx</DependentUpon>
     </Compile>
     <Compile Include="Site1.Master.cs">
       <DependentUpon>Site1.Master</DependentUpon>
@@ -195,6 +289,20 @@
     </Compile>
     <Compile Include="index.aspx.designer.cs">
       <DependentUpon>index.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="team.aspx.cs">
+      <DependentUpon>team.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="team.aspx.designer.cs">
+      <DependentUpon>team.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="testimonial.aspx.cs">
+      <DependentUpon>testimonial.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="testimonial.aspx.designer.cs">
+      <DependentUpon>testimonial.aspx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
@@ -290,9 +398,7 @@
       <DependentUpon>Web.config</DependentUpon>
     </None>
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="HotelImages\" />
-  </ItemGroup>
+  <ItemGroup />
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
     <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>

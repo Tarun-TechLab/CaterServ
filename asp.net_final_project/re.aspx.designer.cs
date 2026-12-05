@@ -15,13 +15,13 @@ namespace asp.net_final_project
     {
 
         /// <summary>
-        /// ddlCountry control.
+        /// ddlState control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlCountry;
+        protected global::System.Web.UI.WebControls.DropDownList ddlState;
 
         /// <summary>
         /// ddlCity control.
@@ -33,15 +33,6 @@ namespace asp.net_final_project
         protected global::System.Web.UI.WebControls.DropDownList ddlCity;
 
         /// <summary>
-        /// ddlPalace control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlPalace;
-
-        /// <summary>
         /// ddlEventType control.
         /// </summary>
         /// <remarks>
@@ -51,15 +42,6 @@ namespace asp.net_final_project
         protected global::System.Web.UI.WebControls.DropDownList ddlEventType;
 
         /// <summary>
-        /// ddlNoOfPalace control.
-        /// </summary>
-        /// <remarks>
-        /// Auto-generated field.
-        /// To modify move field declaration from designer file to code-behind file.
-        /// </remarks>
-        protected global::System.Web.UI.WebControls.DropDownList ddlNoOfPalace;
-
-        /// <summary>
         /// ddlFoodType control.
         /// </summary>
         /// <remarks>
@@ -67,6 +49,15 @@ namespace asp.net_final_project
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.DropDownList ddlFoodType;
+
+        /// <summary>
+        /// txtTables control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.TextBox txtTables;
 
         /// <summary>
         /// txtContact control.
@@ -96,6 +87,15 @@ namespace asp.net_final_project
         protected global::System.Web.UI.WebControls.TextBox txtEmail;
 
         /// <summary>
+        /// GridView1 control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.GridView GridView1;
+
+        /// <summary>
         /// Button1 control.
         /// </summary>
         /// <remarks>
@@ -105,12 +105,12 @@ namespace asp.net_final_project
         protected global::System.Web.UI.WebControls.Button Button1;
 
         /// <summary>
-        /// GridView1 control.
+        /// Label1 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.GridView GridView1;
+        protected global::System.Web.UI.WebControls.Label Label1;
     }
 }
