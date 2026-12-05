@@ -2,7 +2,7 @@
 
 CaterServ is a catering website for Punjabi and Gujarati food, built with **ASP.NET Web Forms (C#)** and **SQL Server LocalDB**. Customers browse the menu, book catering for an event and follow their booking, while the admin confirms bookings and keeps the menu up to date.
 
-![CaterServ menu page](screenshots/menu.png)
+![CaterServ home page](screenshots/home.png)
 
 ## Features
 
@@ -53,6 +53,10 @@ flowchart LR
 
 ## Screenshots
 
+| Menu | Login |
+| --- | --- |
+| ![Menu page](screenshots/menu.png) | ![Login page](screenshots/login.png) |
+
 | Booking: choosing dishes | My Profile |
 | --- | --- |
 | ![Booking page](screenshots/booking.png) | ![My Profile](screenshots/my-profile.png) |
@@ -60,10 +64,6 @@ flowchart LR
 | Admin Panel | Manage Menu |
 | --- | --- |
 | ![Admin Panel](screenshots/admin-panel.png) | ![Manage Menu](screenshots/manage-menu.png) |
-
-| Login |
-| --- |
-| ![Login page](screenshots/login.png) |
 
 ## Run it on your computer
 
