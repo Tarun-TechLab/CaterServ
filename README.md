@@ -110,4 +110,4 @@ A BCA group project at RK University by Tarun Sinha, Yash Harsoda and Aman Multa
 
 ## Credits
 
-The page design is based on the free CaterServ template by HTML Codex, licensed under the Creative Commons Attribution 4.0 licence (see `asp.net_final_project/LICENSE.txt`).
+The page design is based on the free CaterServ template by [HTML Codex](https://htmlcodex.com), licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/).

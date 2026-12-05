@@ -162,7 +162,6 @@
     <Content Include="lib\waypoints\waypoints.min.js" />
     <Content Include="lib\wow\wow.js" />
     <Content Include="lib\wow\wow.min.js" />
-    <Content Include="LICENSE.txt" />
     <Content Include="login.aspx" />
     <Content Include="menu.aspx" />
     <Content Include="MenuImages\Bajri_Na_Vada.jpg" />
