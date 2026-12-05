@@ -1,7 +1,8 @@
 -- ================================================================
 --  CaterServ - database setup
 -- ================================================================
---  Run this once in the project's database (App_Data\Database1.mdf):
+--  The project already includes this database (App_Data\Database1.mdf).
+--  Use this script only to make it again in a new, empty Database1.mdf:
 --  Visual Studio > View > Server Explorer > right-click the database
 --  > New Query, paste this whole file and click Execute.
 --
