@@ -70,10 +70,12 @@ flowchart LR
 You need Windows and **Visual Studio 2022** with the **ASP.NET and web development** workload, which includes .NET Framework 4.7.2 and SQL Server Express LocalDB.
 
 1. Clone the repository and open `asp.net_final_project.sln` in Visual Studio.
-2. Create the database. In Solution Explorer, right-click the project, choose **Add > Add ASP.NET Folder > App_Data** if the folder is missing, then right-click `App_Data` and choose **Add > New Item > SQL Server Database**, named `Database1.mdf`.
-3. Open **View > Server Explorer**, right-click the new database and choose **New Query**. Paste the contents of [`database/CaterServ_tables.sql`](database/CaterServ_tables.sql) and click **Execute**. This creates the four tables, the admin login and the 16 dishes.
-4. Choose **Build > Rebuild Solution** (this restores the NuGet packages), then run the site with IIS Express.
-5. Log in as the admin with `admin@caterserv.com` / `admin123`, or register a customer account to make a booking.
+2. Choose **Build > Rebuild Solution** (this restores the NuGet packages), then run the site with IIS Express.
+3. Log in as the admin with `admin@caterserv.com` / `admin123`, or register a customer account to make a booking.
+
+The database is already in `App_Data\Database1.mdf`: the four tables, the admin login and the 16 dishes, with no customers or bookings. It opens automatically when the site runs and needs SQL Server 2019 LocalDB or newer, which comes with Visual Studio 2022.
+
+If the database doesn't open, make a new one with the script. In Solution Explorer, delete `Database1.mdf` from `App_Data`, then right-click `App_Data`, choose **Add > New Item > SQL Server Database** and name it `Database1.mdf`. Open **View > Server Explorer**, right-click the new database, choose **New Query**, paste the contents of [`database/CaterServ_tables.sql`](database/CaterServ_tables.sql) and click **Execute**.
 
 The pages load jQuery, Bootstrap's JavaScript, the fonts and the icons from the internet, so keep the computer online while using the site.
 
@@ -94,9 +96,9 @@ asp.net_final_project/
     team.aspx, testimonial.aspx, contact.aspx    information pages
     MenuImages/             dish photos
     css/, js/, lib/, img/, scss/                 styles, scripts and images
-    App_Data/               local database (not stored in the repository)
+    App_Data/               Database1.mdf: tables, admin login and dishes
 database/
-    CaterServ_tables.sql    script that creates the tables and starting data
+    CaterServ_tables.sql    script that makes the same database from scratch
 screenshots/                images used in this README
 ```
 
