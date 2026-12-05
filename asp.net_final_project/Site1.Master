@@ -25,7 +25,7 @@
         <!-- Customized Bootstrap Stylesheet -->
         <link href="css/bootstrap.min.css" rel="stylesheet" />
 
-        <!-- Template Stylesheet -->
+        <!-- Main Stylesheet -->
         <link href="css/style.css" rel="stylesheet" />
     <asp:ContentPlaceHolder ID="head" runat="server">
     </asp:ContentPlaceHolder>
@@ -186,7 +186,7 @@
         <script src="lib/lightbox/js/lightbox.min.js"></script>
         <script src="lib/owlcarousel/owl.carousel.min.js"></script>
 
-        <!-- Template Javascript -->
+        <!-- Main Javascript -->
         <script src="js/main.js"></script>
 </body>
 </html>
