@@ -53,17 +53,57 @@ flowchart LR
 
 ## Screenshots
 
-| Menu | Login |
+### Customer pages
+
+| Register | Login |
 | --- | --- |
-| ![Menu page](screenshots/menu.png) | ![Login page](screenshots/login.png) |
+| ![Register](screenshots/register.png) | ![Login](screenshots/login.png) |
+
+| Menu | Booking: event details |
+| --- | --- |
+| ![Menu](screenshots/menu.png) | ![Booking: event details](screenshots/booking-event-details.png) |
 
 | Booking: choosing dishes | My Profile |
 | --- | --- |
-| ![Booking page](screenshots/booking.png) | ![My Profile](screenshots/my-profile.png) |
+| ![Booking: choosing dishes](screenshots/booking.png) | ![My Profile](screenshots/my-profile.png) |
 
-| Admin Panel | Manage Menu |
+### Admin pages
+
+| Admin Panel: dashboard | Admin Panel: updating a ticket |
 | --- | --- |
-| ![Admin Panel](screenshots/admin-panel.png) | ![Manage Menu](screenshots/manage-menu.png) |
+| ![Admin Panel: dashboard](screenshots/admin-panel.png) | ![Admin Panel: updating a ticket](screenshots/admin-tickets.png) |
+
+| Admin Panel: filtering tickets by status | Admin Panel: registered users |
+| --- | --- |
+| ![Admin Panel: filtering tickets by status](screenshots/admin-ticket-filter.png) | ![Admin Panel: registered users](screenshots/admin-users.png) |
+
+| Manage Menu: dish form | Manage Menu: dishes on the menu |
+| --- | --- |
+| ![Manage Menu: dish form](screenshots/manage-menu-form.png) | ![Manage Menu: dishes on the menu](screenshots/manage-menu.png) |
+
+### Information pages
+
+| About | Services |
+| --- | --- |
+| ![About](screenshots/about.png) | ![Services](screenshots/services.png) |
+
+| Services: what we offer | Events |
+| --- | --- |
+| ![Services: what we offer](screenshots/services-offer.png) | ![Events](screenshots/events.png) |
+
+| Events: photo gallery | Contact |
+| --- | --- |
+| ![Events: photo gallery](screenshots/events-gallery.png) | ![Contact](screenshots/contact.png) |
+
+| Contact: form and details | Footer |
+| --- | --- |
+| ![Contact: form and details](screenshots/contact-form.png) | ![Footer](screenshots/footer.png) |
+
+The navigation bar before login:
+
+![Navigation bar](screenshots/navbar.png)
+
+Phone numbers and personal email addresses are blurred in the screenshots.
 
 ## Run it on your computer
 
@@ -99,7 +139,7 @@ asp.net_final_project/
     App_Data/               Database1.mdf: tables, admin login and dishes
 database/
     CaterServ_tables.sql    script that makes the same database from scratch
-screenshots/                images used in this README
+screenshots/                screenshots of every page, used in this README
 ```
 
 ## Notes
@@ -108,7 +148,7 @@ This is a college project. Passwords are stored as plain text and the SQL querie
 
 ## Team
 
-A BCA group project at RK University by Tarun Sinha, Yash Harsoda and Aman Multani.
+A BCA group project at RK University by Tarun Sinha, Yash Harsoda and Aman Multani. The project was approved and submitted in December 2026.
 
 ## Credits
 
