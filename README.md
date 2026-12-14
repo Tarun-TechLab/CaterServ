@@ -2,6 +2,8 @@
 
 CaterServ is a catering website for Punjabi and Gujarati food, built with **ASP.NET Web Forms (C#)** and **SQL Server LocalDB**. Customers browse the menu, book catering for an event and follow their booking, while the admin confirms bookings and keeps the menu up to date.
 
+Made by [Tarun Sinha](https://github.com/Tarun-TechLab), [Yash Harsoda](https://github.com/yash5006) and [Aman Multani](https://github.com/amultani317-droid).
+
 ![CaterServ home page](screenshots/home.png)
 
 ## Features
@@ -148,7 +150,13 @@ This is a college project. Passwords are stored as plain text and the SQL querie
 
 ## Team
 
-A BCA group project at RK University by Tarun Sinha, Yash Harsoda and Aman Multani. The project was approved and submitted in December 2026.
+A BCA group project at RK University. The project was approved and submitted in December 2026.
+
+| Member | GitHub | Worked on |
+| --- | --- | --- |
+| Tarun Sinha | [@Tarun-TechLab](https://github.com/Tarun-TechLab) | Backend, customer side: login state in the master page (navigation bar and logout), Register, Login, Event Booking and My Profile |
+| Yash Harsoda | [@yash5006](https://github.com/yash5006) | Backend, admin side and database: the four tables, the dishes on the Home and Menu pages, the Admin Panel and Manage Menu |
+| Aman Multani | [@amultani317-droid](https://github.com/amultani317-droid) | Frontend: the master page layout, the style sheet, the design of all pages, and the About, Services, Events, Blog, Team, Testimonial and Contact pages |
 
 ## Credits
 
